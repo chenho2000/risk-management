@@ -1,0 +1,9 @@
+John C. Hull, John C. Hull Supplementary Textbook Resources, maintained by Rotman FinHub.
+https://github.com/rotmanfinhub/john-hull-textbook-resources
+https://github.com/rotmanfinhub/john-hull-textbook-resources/tree/main/Risk%20Management%20and%20Financial%20Institutions%2C%206th%20Edition
+© John C. Hull. Except where otherwise indicated, CC BY-NC 4.0.
+https://creativecommons.org/licenses/by-nc/4.0/
+
+本目录收录 Rotman FinHub 公开的 Risk Management and Financial Institutions, 6th Edition 下载包全部 50 项。除整理目录外原始内容不变。逐项路径及 SHA-256 见 manifest.csv。另保留仓库许可、说明与引用信息。两份 bivar.xls 分属不同源目录，内容的字节序列并不完全相同。旧版迁移矩阵与早期操作风险示例的适用范围见两个子目录 README.md。
+本学习指南、独立题解、实验脚本与 9.18.xlsx 是另行编写的学习材料。原教材、外部课程及银行报告不属于本归档许可范围。仅供非商业学习，请保留作者及许可说明。
+建议先看学习计划的资料索引。旧版 XLS 文件可只读查看，不必启用宏或外部链接。计算时以六版题设、原表和对应数据为准。

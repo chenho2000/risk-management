@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal textbook, offline study kit and scratch builds
+/*.pdf
+*.zip
+/output/
+/tmp/
+/private/
+source-preview/
+.DS_Store
+node_modules/

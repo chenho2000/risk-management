@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="488" viewBox="0 0 920 488" role="img">
+<title>两年迁移矩阵   /   Two-year transitions</title>
+<rect x="0" y="0" width="920" height="488" fill="white" rx="12"/>
+<g font-family="Arial, PingFang SC, sans-serif" fill="#183447">
+<text x="26" y="38" fill="#183447" font-size="23" font-weight="600" text-anchor="start">两年迁移矩阵   /   Two-year transitions</text>
+<text x="894" y="37" fill="#33655c" font-size="17" font-weight="600" text-anchor="end">单位 / Unit     %</text>
+<rect x="19" y="56" width="882" height="46" fill="#143952" rx="5"/>
+<text x="68" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">起 → 终</text>
+<text x="166" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">AAA</text>
+<text x="264" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">AA</text>
+<text x="362" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">A</text>
+<text x="460" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">BBB</text>
+<text x="558" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">BB</text>
+<text x="656" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">B</text>
+<text x="754" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">CCC/C</text>
+<text x="852" y="86" fill="white" font-size="17" font-weight="600" text-anchor="middle">D</text>
+<rect x="19" y="102" width="882" height="42" fill="#f0f5f7"/>
+<text x="68" y="130" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">AAA</text>
+<rect x="120" y="105" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="166" y="130" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">80.79</text>
+<text x="264" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">16.90</text>
+<text x="362" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">1.76</text>
+<text x="460" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.17</text>
+<text x="558" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.20</text>
+<text x="656" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.07</text>
+<text x="754" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.07</text>
+<text x="852" y="130" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.02</text>
+<text x="68" y="172" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">AA</text>
+<text x="166" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.91</text>
+<rect x="218" y="147" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="264" y="172" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">82.59</text>
+<text x="362" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">14.84</text>
+<text x="460" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">1.32</text>
+<text x="558" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.13</text>
+<text x="656" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.12</text>
+<text x="754" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.03</text>
+<text x="852" y="172" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.05</text>
+<rect x="19" y="186" width="882" height="42" fill="#f0f5f7"/>
+<text x="68" y="214" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">A</text>
+<text x="166" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.06</text>
+<text x="264" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">3.07</text>
+<rect x="316" y="189" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="362" y="214" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">86.08</text>
+<text x="460" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">9.67</text>
+<text x="558" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.69</text>
+<text x="656" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.26</text>
+<text x="754" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.04</text>
+<text x="852" y="214" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.12</text>
+<text x="68" y="256" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">BBB</text>
+<text x="166" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="264" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.24</text>
+<text x="362" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">6.38</text>
+<rect x="414" y="231" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="460" y="256" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">84.88</text>
+<text x="558" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">6.76</text>
+<text x="656" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">1.12</text>
+<text x="754" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.21</text>
+<text x="852" y="256" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.41</text>
+<rect x="19" y="270" width="882" height="42" fill="#f0f5f7"/>
+<text x="68" y="298" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">BB</text>
+<text x="166" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.02</text>
+<text x="264" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.06</text>
+<text x="362" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.40</text>
+<text x="460" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">8.97</text>
+<rect x="512" y="273" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="558" y="298" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">74.53</text>
+<text x="656" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">12.96</text>
+<text x="754" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">1.27</text>
+<text x="852" y="298" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">1.80</text>
+<text x="68" y="340" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">B</text>
+<text x="166" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="264" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.04</text>
+<text x="362" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.16</text>
+<text x="460" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.58</text>
+<text x="558" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">8.90</text>
+<rect x="610" y="315" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="656" y="340" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">73.61</text>
+<text x="754" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">7.73</text>
+<text x="852" y="340" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">8.98</text>
+<rect x="19" y="354" width="882" height="42" fill="#f0f5f7"/>
+<text x="68" y="382" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">CCC/C</text>
+<text x="166" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="264" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.01</text>
+<text x="362" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.19</text>
+<text x="460" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.35</text>
+<text x="558" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">1.66</text>
+<text x="656" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">20.06</text>
+<rect x="708" y="357" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="754" y="382" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">26.74</text>
+<text x="852" y="382" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">50.99</text>
+<text x="68" y="424" fill="#183447" font-size="17" font-weight="600" text-anchor="middle">D</text>
+<text x="166" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="264" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="362" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="460" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="558" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="656" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<text x="754" y="424" fill="#1a394a" font-size="19" font-weight="400" text-anchor="middle">0.00</text>
+<rect x="806" y="399" width="92" height="36" rx="5" fill="#d6eee8"/>
+<text x="852" y="424" fill="#0a6559" font-size="19" font-weight="600" text-anchor="middle">100.00</text>
+<text x="26" y="470" fill="#526b78" font-size="16" font-weight="400" text-anchor="start">行是起始评级，列是期末评级。    Rows give initial ratings and columns give ending ratings.</text>
+</g></svg>
